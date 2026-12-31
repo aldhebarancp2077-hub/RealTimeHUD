@@ -1,0 +1,8 @@
+﻿config.json
+meta.ini
+*.log
+*.zip
+*.7z
+*.rar
+Thumbs.db
+.DS_Store
