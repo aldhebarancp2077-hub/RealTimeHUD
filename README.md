@@ -4,7 +4,7 @@
 
 Customizable real-world PC & Night City digital clock overlay for Cyberpunk 2077 (CET).
 
-- **Author:** AldheBaran ([Nexus Mods](https://https://nexusmods.com/profile/AldheBaraan) | [YouTube](https://https://youtube.com/@AldheBaranCP2077))
+- **Author:** AldheBaran ([Nexus Mods](https://nexusmods.com/profile/AldheBaraan) | [YouTube](https://youtube.com/@AldheBaranCP2077))
 
 ## Features
 - **Clock Source:** Real PC time, Night City time, or both side by side.
